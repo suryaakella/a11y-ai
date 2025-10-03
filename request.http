@@ -1,0 +1,54 @@
+### Health Check
+GET http://localhost:3000/health
+
+### PSI scan (AI ON)
+POST http://localhost:3000/scan
+Content-Type: application/json
+
+{
+  "url": "https://example.com",
+  "strategy": "mobile",
+  "providers": ["psi"],
+  "ai": { "enabled": true }
+}
+
+### WAVE+PSI (if key)
+POST http://localhost:3000/scan
+Content-Type: application/json
+
+{
+  "url": "https://example.com",
+  "providers": ["psi","wave"]
+}
+
+### Desktop scan with AI
+POST http://localhost:3000/scan
+Content-Type: application/json
+
+{
+  "url": "https://web.dev",
+  "strategy": "desktop",
+  "providers": ["psi"],
+  "ai": { "enabled": true }
+}
+
+### Scan without AI
+POST http://localhost:3000/scan
+Content-Type: application/json
+
+{
+  "url": "https://github.com",
+  "strategy": "mobile",
+  "providers": ["psi"],
+  "ai": { "enabled": false }
+}
+
+### Invalid URL (should return 400)
+POST http://localhost:3000/scan
+Content-Type: application/json
+
+{
+  "url": "not-a-valid-url",
+  "strategy": "mobile",
+  "providers": ["psi"]
+}
