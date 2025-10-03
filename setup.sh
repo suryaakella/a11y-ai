@@ -29,3 +29,4 @@ echo "     -d '{\"url\": \"https://example.com\", \"providers\": [\"demo\"]}'"
 echo ""
 echo "🎯 Starting server..."
 yarn dev
+

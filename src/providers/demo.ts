@@ -91,3 +91,4 @@ export async function scanDemo(url: string): Promise<{ score?: number; issues: I
     issues: mockIssues,
   };
 }
+

@@ -46,3 +46,4 @@ This project includes several security measures:
 - No hardcoded secrets
 - Secure HTTP client with timeouts
 - Proper error handling without information leakage
+

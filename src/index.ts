@@ -38,3 +38,4 @@ process.on('unhandledRejection', (reason, promise) => {
   logger.fatal({ reason, promise }, 'Unhandled rejection');
   process.exit(1);
 });
+

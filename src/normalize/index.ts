@@ -121,3 +121,4 @@ function mapImpactToPriority(impact: IssueImpact): Priority {
       return 'P2';
   }
 }
+

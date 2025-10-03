@@ -59,3 +59,4 @@ export function getRelativePath(absolutePath: string): string {
   const projectRoot = process.cwd();
   return path.relative(projectRoot, absolutePath);
 }
+
